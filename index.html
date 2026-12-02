@@ -1,0 +1,83 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h3>Registration Form</h3>
+
+            <img src="https://static.vecteezy.com/system/resources/previews/005/437/587/large_2x/danger-toxic-chemicals-symbol-sign-on-white-background-free-vector.jpg" class="danger-icon" alt="Danger">
+            <section class="info">
+                <a href="tel:+918863973020" >+91 8863973020</a>
+            <a href="mailto:kumar@gyaniinstitute.com">kumar@gyaniinstitute.com</a>
+        </section>
+        </header>
+        <main class="registration">
+            <form action="next.html" id="registration-form">
+                <section class="group-section1">
+                    <h4>Personal Information</h4> <br>
+                    <div class="row1">
+                    <input class="name1" name="firstName" type="text" placeholder="First Name" maxlength="80" required>
+                    <input class="name2" name="middleName" type="text" placeholder="Middle Name" maxlength="80">
+                    <input class="name3" name="lastName" type="text" placeholder="Last Name" maxlength="80" required>
+                    </div>
+                    <br>
+                    <input required class="name4" name="dateOfBirth" type="date" aria-label="Date of Birth">
+                    <input required class="name5" name="studentId" type="text" placeholder="Student ID" maxlength="40">
+                </section>
+                <section class="group-section2">
+                    <h4>Address</h4>
+                    <input type="text" name="streetAddress" required placeholder="Street Address" maxlength="200">
+                    <input type="text" name="city" placeholder="City" maxlength="80">
+                    <input type="text" name="state" placeholder="State" class="section2-input" maxlength="80">
+                    <input type="text" name="zipCode" placeholder="Zip Code" class="section2-input" maxlength="20">
+                </section>
+                <section class="group-section3">
+                    <h4>Contact information</h4>
+                    <input type="email" name="email" required placeholder="Email Address" id="email" maxlength="254" autocomplete="email">
+                    <input type="tel" name="phone" required placeholder="India mobile number (10 digits or +91)" id="phone" maxlength="24" autocomplete="tel">
+                    <div class="otp-row">
+                        <input type="text" name="otp" required placeholder="Email OTP" class="section3-input" id="otp"
+                        inputmode="numeric" maxlength="6" pattern="[0-9]{6}">
+                        <button type="button" id="send-email-otp" class="otp-button">Send Email OTP</button>
+                    </div>
+                    <div class="otp-row">
+                        <input type="text" name="phoneOtp" required placeholder="SMS OTP" class="section3-input" id="phone-otp"
+                        inputmode="numeric" maxlength="6" pattern="[0-9]{6}">
+                        <button type="button" id="send-phone-otp" class="otp-button">Send SMS OTP</button>
+                    </div>
+                    <p id="email-otp-message" class="otp-message" role="status"></p>
+                    <p id="phone-otp-message" class="otp-message" role="status"></p>
+                    <input type="text" name="instagramUsername" required placeholder="Instagram Username" class="section3-input insta" maxlength="30">
+                </section>
+                <section class="group-section4">
+                    <h4>Your Type </h4>
+                    <label> Your Flag: </label>
+                    <input type="radio" required value="red" name="flag" class="red-flag">
+                <input type="radio" required value="green" name="flag" class="green-flag">
+               Red Flag:  <a>&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;</a>   Green Flag: 
+
+                    <select required name="relationshipStatus" aria-label="Relationship status">
+                        <option value="" selected disabled>Relationship status</option>
+                        <option value="single">Single</option>
+                        <option value="student">akhand single</option>
+                        <option value="faculty">past does'n matter </option>
+                        <option value="alumni">true love </option>
+                    </select>
+                </section>
+                 <input type="submit" value="Submit" class="submit">
+                <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+            </form>
+        </main>
+    </div>
+    <script src="/app.js" defer></script>
+</body>
+
+</html>

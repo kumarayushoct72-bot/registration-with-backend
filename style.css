@@ -1,0 +1,264 @@
+.container{
+    border: 2px solid rgba(22, 22, 22,0);
+    margin: 0px;
+    height: 100vh;
+    padding: 10px; 
+    box-shadow: 0px 0px 10px rgb(20, 19, 19);
+    border-radius: 10px;
+    background-color: rgb(194, 218, 241);
+}
+h3{
+    width: 70%;
+    position: relative;
+    left: 30%;
+    top: -8px;
+}
+.danger-icon {
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    left: 15%;
+    top: 3%;
+    border-radius: 50%;
+    animation: rotate 2s linear infinite;
+}
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }to {
+        transform: rotate(360deg);
+    }
+}
+.name{
+    display: inline-block;
+    width:28%;
+    position: relative;
+    left: 0.3%;
+    
+}
+.registration{
+    position: relative;
+}
+.row1{
+    display: flex;
+    justify-content: space-between;
+    gap: 7px;
+    position: relative;
+    width: 100%;
+    top: -25px;
+    left: 0%;
+}
+.row1> input{
+    align-items: center;
+    justify-content: center;
+    padding-left: 10px;
+    text-align: center;
+    font-size: 100%;
+    width: 100%;
+}
+.name4, .name5{
+    display: inline-block;
+    width: 47%;
+    position: relative;
+    left: 0.1%;
+    top: -37px;
+ font-size: 100%;
+    text-align: center;
+}
+.name5{
+    top: -37.3px;
+    left: 1%;
+}
+h4{
+    justify-self: center;
+    border-radius: 50px; 
+    border-bottom: 8px solid rgb(64, 218, 90);   
+   width: 190px;
+   text-align: center;
+}
+.group-section1{
+    position: relative;
+    top: 20px;
+}
+.group-section2{
+    position: relative;
+    top: -20px;
+}
+.group-section2> input{
+    display: inline-block;
+    width: 47%;
+    position: relative;
+    left: 0.1%;
+    top: -0.7px;
+ font-size: 100%;
+    text-align: center;
+}
+
+.group-section3{
+    position: relative;
+    top: -20px;
+    
+}
+.section2-input{
+    display: inline-block;
+    width: 47%;
+    position: relative;
+    left: 0.1%;
+    top: -0.7px;
+ font-size: 100%;
+    text-align: center;
+}
+.section2-input{
+    
+    position: relative;
+    left: 0.1% !important; 
+    top: 5.27px !important;
+
+}
+.group-section3> input{
+    display: inline-block;
+    width: 47%;
+    position: relative;
+    left: 0.1%;
+    top: -0.7px;
+ font-size: 100%;
+    text-align: center;
+}
+.section3-input{
+    top: 4.2px !important;
+}
+.otp-row{
+    display: inline-flex;
+    width: 47%;
+    position: relative;
+    left: 1%;
+    top: 4.2px;
+    gap: 6px;
+}
+.otp-row .section3-input{
+    top: 0 !important;
+    width: 100%;
+}
+.otp-button{
+    width: 95px;
+    height: 32px;
+    border: 0;
+    border-radius: 5px;
+    background: rgb(64, 218, 90);
+    color: #12351b;
+    font-weight: bold;
+    cursor: pointer;
+}
+.otp-button:disabled{
+    cursor: not-allowed;
+    opacity: 0.65;
+}
+.otp-message{
+    margin: 8px 0 0;
+    min-height: 18px;
+    font-size: 13px;
+}
+.otp-message.success{
+    color: #176b32;
+}
+.otp-message.error{
+    color: #b32626;
+}
+.form-message.success{
+    color: #176b32;
+}
+.form-message.error{
+    color: #b32626;
+}
+.form-message.pending{
+    color: #333;
+}
+.group-section4> input{
+    position: relative;
+    top: -0px;
+    color: aliceblue;
+}
+#otp{
+    height: 22px;
+}
+.group-section4{
+    position: relative;
+    top: -50px;
+}
+.red-flag, .green-flag{
+    position: relative;
+    font-size: 30px;
+    height: 20px; width: 20px;
+    color: aliceblue;
+}
+.green-flag{
+    left: 110px;
+    top: 4px !important;
+}
+.red-flag{
+    left: 35px;
+    top: 4px !important;
+}
+.group-section4> label{
+    position: relative;
+    left: 5.1%;
+    top: -0.7px;
+    
+}
+.group-section4> select{
+    position: relative;
+    left: 5.1%;
+    top: 10.7px;
+    height: 40px;
+    width: 90%;
+    font-size: 30px;
+    text-align: center;
+}
+.submit{
+    height: 40px;
+    font-size: 30px;
+    width: 50%;
+    position: relative;
+    left: 25%;
+    top: 10px;
+    border-radius: 10px;
+    background-color: rgba(68, 69, 69, 0.4);
+    border: none;
+    box-shadow:  inset 0px 0px 10px rgb(250, 248, 248);
+}
+header> .info a{
+    text-decoration: none;
+    color: white;
+   
+}
+.info{
+     border-top: 2px solid rgb(11, 10, 10);
+    border-bottom: 2px solid rgb(11, 10, 10);
+    background-color: rgb(162, 179, 223);
+    position: relative;
+    width: 110%;
+    display: flex;
+    font-size: 100%;
+    justify-content: space-around;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    left: -20px;
+    text-align: center;
+    
+}
+.info> a:nth-child(1){
+    position: relative;
+    left: 1%;
+}
+.info> a:nth-child(2){
+    position: relative;
+    left: 5.1%;
+}
+input{
+    border: 1.5px solid rgb(11, 10, 10);
+}
+.insta{
+    position: relative;
+    top: -30px !important;
+    left: 48% !important;
+}
